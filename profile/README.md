@@ -3,7 +3,7 @@
 Industrial software from Baku: SCADA, industrial protocols and the tools engineers use around them.
 
 [![Website](https://img.shields.io/badge/lunasoft.az-111?style=flat-square&logo=googlechrome&logoColor=white)](https://lunasoft.az)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-lunasoft--llc-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/company/lunasoft-llc)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-lunasoft--az-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/company/lunasoft-az)
 [![NuGet](https://img.shields.io/nuget/v/LunaLink?style=flat-square&label=LunaLink&logo=nuget)](https://www.nuget.org/packages/LunaLink/)
 
 ## Open source
@@ -29,4 +29,4 @@ Industrial software from Baku: SCADA, industrial protocols and the tools enginee
 
 ---
 
-[lunasoft.az](https://lunasoft.az) · [LinkedIn](https://www.linkedin.com/company/lunasoft-llc) · [info@lunasoft.az](mailto:info@lunasoft.az) · Baku, Azerbaijan
+[lunasoft.az](https://lunasoft.az) · [LinkedIn](https://www.linkedin.com/company/lunasoft-az) · [Facebook](https://www.facebook.com/lunasoft.az) · [Instagram](https://instagram.com/lunasoft.az) · [info@lunasoft.az](mailto:info@lunasoft.az) · Baku, Azerbaijan
